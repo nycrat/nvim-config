@@ -17,5 +17,6 @@ require('oil').setup {
       function() vim.cmd("silent exec '!open " .. require('oil').get_current_dir() .. "'") end,
       desc = 'Open CWD with Default System File Explorer',
     },
+    ['gt'] = { 'actions.open_terminal', mode = 'n' },
   },
 }

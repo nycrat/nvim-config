@@ -606,11 +606,17 @@ do
     -- You can put your default mappings / updates / etc. in here
     --  All the info you're looking for is in `:help telescope.setup()`
     --
-    -- defaults = {
-    --   mappings = {
-    --     i = { ['<c-enter>'] = 'to_fuzzy_refine' },
-    --   },
-    -- },
+    defaults = {
+      layout_strategy = 'vertical',
+      layout_config = {
+        vertical = {
+          height = 0.95,
+          preview_cutoff = 10,
+          prompt_position = 'bottom',
+          width = 0.8,
+        },
+      },
+    },
     -- pickers = {}
     extensions = {
       ['ui-select'] = { require('telescope.themes').get_dropdown() },
@@ -909,6 +915,7 @@ do
       --
       -- You can use 'stop_after_first' to run the first available formatter from the list
       -- javascript = { "prettierd", "prettier", stop_after_first = true },
+      html = { 'prettier' },
     },
   }
 
